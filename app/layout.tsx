@@ -28,7 +28,7 @@ export default function RootLayout({
                 </span>
                 <AlertTriangle className="w-4 h-4 text-amber-300 flex-shrink-0" />
                 <span>
-                  <strong>ALERT:</strong> If your child is experiencing a life-threatening emergency, call <strong>911</strong> immediately. (This application is a prototype and should not be used for clinical guidance. It is used only for testing purposes.)
+                  <strong>ALERT:</strong> If your child is experiencing a life-threatening emergency, call <strong>911</strong> immediately. <strong>(This application is a prototype and should not be used for clinical guidance. It is used only for testing purposes.)</strong>
                 </span>
               </div>
               <div className="flex items-center gap-3 flex-shrink-0">
